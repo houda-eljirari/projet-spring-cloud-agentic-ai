@@ -83,9 +83,3 @@ Projet d'architecture distribuée à base de microservices **Spring Cloud**, d'u
 | **Intelligence Artificielle** | Spring AI, Ollama (`llama3.2:3b`), TelegramBots API |
 | **Frontend** | Angular 21 (Standalone Architecture), Bootstrap 5, RxJS |
 | **Base de Données & Outils** | H2 Database, PostgreSQL, Maven, Git, IntelliJ IDEA |
-
----
-
-## Prochaines Étapes
-- [ ] **Sécurisation Keycloak** : Implémentation d'une authentification centralisée OpenID Connect / OAuth2 (SSO) pour le Gateway et le Frontend.
-- [ ] **Conteneurisation Docker** : Orchestration globale de l'ensemble des conteneurs via `docker-compose.yml`.
