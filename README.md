@@ -1,6 +1,6 @@
 # E-Bank : demande de crédit sécurisée (Angular et Telegram via MCP)
 
-Projet de groupe, Pr. Mohamed YOUSSFI. Un client dépose une demande de crédit depuis Angular ou depuis un chatbot Telegram. Un conseiller l'accepte ou la refuse avec un motif. Le client est notifié via Kafka.
+Un client dépose une demande de crédit depuis Angular ou depuis un chatbot Telegram. Un conseiller l'accepte ou la refuse avec un motif. Le client est notifié via Kafka.
 
 **Extension choisie :** suivi des demandes via Telegram (`/statut`, outil MCP `list_my_requests`).
 
