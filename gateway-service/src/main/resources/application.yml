@@ -6,10 +6,39 @@ spring:
     name: gateway-service
   cloud:
     gateway:
-      discovery:
-        locator:
-          enabled: true
-          lower-case-service-id: true
+      server:
+        webmvc:
+          routes:
+            - id: customer-service
+              uri: lb://customer-service
+              predicates:
+                - Path=/customer-service/**
+              filters:
+                - StripPrefix=1
+            - id: ebank-service
+              uri: lb://ebank-service
+              predicates:
+                - Path=/ebank-service/**
+              filters:
+                - StripPrefix=1
+            - id: ebank-chatbot-service
+              uri: lb://ebank-chatbot-service
+              predicates:
+                - Path=/ebank-chatbot-service/**
+              filters:
+                - StripPrefix=1
+            - id: credit-service
+              uri: lb://credit-service
+              predicates:
+                - Path=/credit-service/**
+              filters:
+                - StripPrefix=1
+            - id: notification-service
+              uri: lb://notification-service
+              predicates:
+                - Path=/notification-service/**
+              filters:
+                - StripPrefix=1
 
 eureka:
   client:
